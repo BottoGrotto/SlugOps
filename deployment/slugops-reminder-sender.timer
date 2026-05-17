@@ -1,0 +1,12 @@
+[Unit]
+Description=Run SlugOps reminder sender every minute
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+AccuracySec=10s
+Persistent=true
+Unit=slugops-reminder-sender.service
+
+[Install]
+WantedBy=timers.target

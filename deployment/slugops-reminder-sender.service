@@ -1,0 +1,7 @@
+[Unit]
+Description=SlugOps due reminder Telegram sender
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/asus/Slugops
+ExecStart=/home/asus/Slugops/.venv/bin/python /home/asus/Slugops/scripts/reminder_sender.py --once

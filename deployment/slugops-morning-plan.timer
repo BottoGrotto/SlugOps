@@ -1,0 +1,10 @@
+[Unit]
+Description=Run SlugOps morning plan every day at 7 AM
+
+[Timer]
+OnCalendar=*-*-* 07:00:00
+Persistent=true
+Unit=slugops-morning-plan.service
+
+[Install]
+WantedBy=timers.target

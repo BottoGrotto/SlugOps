@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slugops"
+version = "0.1.0"
+description = "Local-first UCSC campus-life AI agent for DGX Spark."
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+google = [
+  "google-api-python-client>=2.0",
+  "google-auth-httplib2>=0.2",
+  "google-auth-oauthlib>=1.0",
+]
+mcp = [
+  "mcp>=1.12",
+]
+realtime = [
+  "gtfs-realtime-bindings>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

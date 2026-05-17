@@ -1,0 +1,12 @@
+[Unit]
+Description=SlugOps morning campus-life plan
+After=network-online.target ollama.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/asus/Slugops
+EnvironmentFile=-/home/asus/Slugops/.env
+ExecStart=/home/asus/Slugops/.venv/bin/python scripts/morning_plan.py
+StandardOutput=append:/home/asus/Slugops/logs/morning-plan.systemd.log
+StandardError=append:/home/asus/Slugops/logs/morning-plan.systemd.log
