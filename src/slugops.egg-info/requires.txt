@@ -1,0 +1,16 @@
+beautifulsoup4>=4.12
+requests>=2.31
+
+[dev]
+pytest>=8.0
+
+[google]
+google-api-python-client>=2.0
+google-auth-httplib2>=0.2
+google-auth-oauthlib>=1.0
+
+[mcp]
+mcp>=1.12
+
+[realtime]
+gtfs-realtime-bindings>=1.0

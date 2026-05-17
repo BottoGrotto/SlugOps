@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: slugops
+Version: 0.1.0
+Summary: Local-first UCSC campus-life AI agent for DGX Spark.
+Requires-Python: >=3.11
+Requires-Dist: beautifulsoup4>=4.12
+Requires-Dist: requests>=2.31
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Provides-Extra: google
+Requires-Dist: google-api-python-client>=2.0; extra == "google"
+Requires-Dist: google-auth-httplib2>=0.2; extra == "google"
+Requires-Dist: google-auth-oauthlib>=1.0; extra == "google"
+Provides-Extra: mcp
+Requires-Dist: mcp>=1.12; extra == "mcp"
+Provides-Extra: realtime
+Requires-Dist: gtfs-realtime-bindings>=1.0; extra == "realtime"
